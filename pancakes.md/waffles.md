@@ -1,5 +1,4 @@
 "# Waffle Recipe
 - 2 cups flour
 - 2 eggs
-- 1.5 cups milk
-- 0.5 cup butter"
+- 1.5 cups milk"
